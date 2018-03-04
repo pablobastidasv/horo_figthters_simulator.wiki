@@ -1,0 +1,10 @@
+:toc:
+
+## What is this POC's goal
+The idea behind this POC is to try to have a small app with one scenario to see how we can develop the whole app.
+
+Initially, we going to have a basic scenario, we going to know the output and with this try to achieve our goal.
+
+## Use Case
+
+## Notes

@@ -1,1 +1,0 @@
-# Here we going to define the Initial POC
