@@ -8,13 +8,16 @@ Initially, we going to have a basic scenario, we going to know the output and wi
 ## Use Case
 
 Damage dealers
-  - http://leagueoflegends.wikia.com/wiki/Fizz[mage]
-  - http://leagueoflegends.wikia.com/wiki/Tristana[marksman]
+
+ * http://leagueoflegends.wikia.com/wiki/Fizz[mage]
+ * http://leagueoflegends.wikia.com/wiki/Tristana[marksman]
 
 Tank
-  - http://leagueoflegends.wikia.com/wiki/Maokai
+
+- http://leagueoflegends.wikia.com/wiki/Maokai
 
 Interesting reading topics:
+
   - http://leagueoflegends.wikia.com/wiki/Champion_statistic
   - http://leagueoflegends.wikia.com/wiki/Damage
   - http://leagueoflegends.wikia.com/wiki/Armor_penetration
@@ -24,6 +27,7 @@ Interesting reading topics:
   - http://leagueoflegends.wikia.com/wiki/Runes_Reforged (Maybe should be added later for the complexity that adds)
 
 Objects
+
   - http://leagueoflegends.wikia.com/wiki/Infinity_Edge[marksman]
   - http://leagueoflegends.wikia.com/wiki/Lich_Bane[mage]
   - http://leagueoflegends.wikia.com/wiki/Warmog%27s_Armor[tank]
