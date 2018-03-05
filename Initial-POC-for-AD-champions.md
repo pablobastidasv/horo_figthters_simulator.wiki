@@ -4,11 +4,11 @@ In this example, we have "Tristana" at level 5.
 
 She has a base attack damage of: 72.4 
 
-Basic attack speed: 0.656 (+1.5% per level) = ?? (I don't know what kind of precision the game manages).
+Basic attack speed: 0.686
 
-It means that every second it displays ?? attacks.
+It means that it makes 0.686 attack per second. So, 1/0.686 = 1 attack every 1.45 seconds.
 
-This would be Tristana without any items or masteries than modifies this numbers. 
+This would be Tristana without any items or runes than modifies these numbers. 
 
 Tristana is going to attack another champion, "Maokai". But champions have statistics like base armor than protect them from basic attacks.
 
@@ -23,7 +23,7 @@ We need to calculate a damage multiplier, it means how much of the original dama
 
 100/ 100 + Armor, in this case 100/100+51.4 = 0.66
 
-So, at level 5 with no items and masteries 1 basic attack from Tristana to Maokai (withour items and masteries too) will make:
+So, at level 5 with no items and masteries 1 basic attack from Tristana to Maokai (without items and runes) will make:
 
 72.4 * 0.66 = 47.784 damage.
 So, Maokai health will be 858.6 - 47.784 = 810.816, after 1 basic attack.
