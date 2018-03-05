@@ -30,4 +30,4 @@ So, Maokai health will be 858.6 - 47.784 = 810.816, after 1 basic attack.
 
 So, it would require 858.6/47.784 =~ 18 attacks for Tristana to kill Maokai. 
 
-BUT, Maokai regenerates at lvl 5 7.3 life per second. So, it will probably will take more attacks than 18 and who knows how many seconds to kill Maokai. Based in the damage dealed, attack speed and regeneration.
+BUT, Maokai regenerates at lvl 5 7.3 life per second. So, it will probably will take more attacks than 18 and who knows how many seconds to kill Maokai. Based in the damage dealt, attack speed and regeneration.
