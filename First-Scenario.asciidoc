@@ -1,6 +1,7 @@
-= Scenario
+:toc:
 
-== Attacker (Tristania)
+== Scenario
+=== Attacker (Tristania)
   - Attack Damage (72.4).
   - Attack speed (0.686 x sec).
 
@@ -8,14 +9,16 @@ Basic Object
   - Add attack damage
   - Add attack speed
 
-== Defender (Maokai)
+=== Defender (Maokai)
   - Vitality (858.6).
   - Armor (51.4).
   - Life regeneration (7.3 x seg).
 
 Basic object 
-  - + Armor.
-  - + Vitality.
-  - + Life regeneration.
+  - Add Armor.
+  - Add Vitality.
+  - Add Life regeneration.
 
+== Expected result
 
+???
